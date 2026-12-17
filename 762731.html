@@ -2,283 +2,293 @@
 	RESULT - Board of Intermediate &amp; Secondary Education, Rawalpindi
 </title>
     <style type="text/css">
-                .Grid {background-color: #fff; margin: 5px 0 10px 0; border: solid 1px #525252; border-collapse:collapse; font-family:Calibri; color: #474747; font-size:13px;}
+        .Grid {
+            background-color: #fff;
+            margin: 5px 0 2px 0;
+            border: solid 1px #525252;
+            border-collapse: collapse;
+            font-family: Calibri;
+            color: #474747;
+            font-size: 13px;
+        }
         .Grid td {
-              padding: 8px;
-              border: solid 1px #c1c1c1; }
-        .Grid th  {
-              padding : 8px;
-              color: #fff;
-              background-color: #005433;
-              border-left: solid 1px #00331e;
-              font-size: 16px;
-              text-align:left;  
-              width:10px;            
+            padding: 10px;
+            border: solid 1px #c1c1c1;
+            word-wrap: break-word;
+        }
+        .Grid th {
+            padding: 10px 4px;
+            color: #fff;
+            background-color: #005433;
+            border: solid 1px #ffffff;
+            font-size: 14px;
+            word-wrap: break-word;
+        }
+        .marks-table {
+            width: 100%;
+            table-layout: fixed;
+            border-collapse: collapse;
+        }
+        .marks-table th {
+            border: solid 1px #ffffff;
+        }
+        .marks-table th.col-subject,
+        .marks-table td.col-subject {
+            width: 28%;
+            text-align: left;
+            padding-left: 8px;
+        }
+        .marks-table th.col-equal,
+        .marks-table td.col-equal {
+            width: 9%;
+            text-align: center;
         }
         .Grid .alt {
-              background: #fcfcfc url(Images/grid-alt.png) repeat-x top; }
-        .Grid .pgr {background: #363670 url(Images/grid-pgr.png) repeat-x top; }
+            background: #fcfcfc url(Images/grid-alt.png) repeat-x top;
+        }
+        .Grid .pgr {
+            background: #363670 url(Images/grid-pgr.png) repeat-x top;
+        }
         .Grid .pgr table { margin: 3px 0; }
-        .Grid .pgr td { border-width: 0; padding: 0 6px; border-left: solid 1px #666; font-weight: bold; color: #fff; line-height: 12px; }  
+        .Grid .pgr td {
+            border-width: 0;
+            padding: 0 6px;
+            border-left: solid 1px #666;
+            font-weight: bold;
+            color: #fff;
+            line-height: 12px;
+        }
         .Grid .pgr a { color: Gray; text-decoration: none; }
         .Grid .pgr a:hover { color: #000; text-decoration: none; }
-		.watermark {
-  position: fixed;
-  top: 25%;
-  left: 50%;
-  transform: translate(-50%, -50%) rotate(-35deg); /* Center aur rotate karne ke liye */
-  font-size: 3.5rem;
-  font-weight: plain;
-  color: rgba(500, 0, 0, 0.50); /* 0.15 Opacity se text halka/transparent dikhega */
-  user-select: none; /* Text select na ho sake */
-  pointer-events: none; /* Mouse click/hover ko bypass kar dega taake neeche wale content par click ho sake */
-  z-index: 9999; /* Page ke upar dikhne ke liye */
-  white-space: nowrap;
-}
-        
+        .image-watermark {
+            position: fixed;
+            top: 34%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            max-width: 30%;
+            max-height: 30%;
+            width: auto;
+            height: auto;
+            opacity: 0.06;
+            user-select: none;
+            pointer-events: none;
+            z-index: 9999;
+        }
+        .header-logo {
+            position: absolute;
+            top: -10px;
+            left: 10px;
+            max-height: 100px;
+            width: auto;
+        }
     </style>
 </head>
-<body style="background-color:#D2E0DD; font-family:Calibri;">
+<body style="background-color:#ffffff; font-family:Calibri;">
     <form method="post" action="./Result_Detail?p=930172&amp;q=2&amp;r=2022" id="form1">
 <div class="aspNetHidden">
 <input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="/wEPDwUKLTg3NDAxNDIxNg9kFgICAw9kFhYCAw8PFgIeBFRleHQFIVNTQyBGaXJzdCBBbm51YWwgRXhhbWluYXRpb24gMjAyMmRkAgUPDxYCHwAFBjkzMDE3MmRkAgcPDxYCHwAFCUhBUSBOQVdBWmRkAgkPDxYCHwAFB1JFR1VMQVJkZAILDw8WAh8ABQM2MjJkZAINDw8WAh8ABQRQQVNTZGQCDw8PFgIfAAUJMjAxNCAtIDMxZGQCEQ8PFgQeB0VuYWJsZWRoHgdWaXNpYmxlaGRkAhMPDxYEHwFoHwJoZGQCFQ8PFgQfAWgfAmhkZAIXD2QWAgIBDxYCHgtfIUl0ZW1Db3VudAIIFhACAQ9kFhACAQ8PFgIfAAUURU5HTElTSCAoQ09NUFVMU09SWSlkZAIDDw8WAh8ABQI0OGRkAgUPDxYCHwAFAjIxZGQCBw8PFgIfAGVkZAIJDw8WAh8ABQI2OWRkAgsPDxYCHwAFBTQ2LjAwZGQCDQ8PFgIfAAUBRGRkAg8PDxYCHwAFBFBhc3NkZAICD2QWEAIBDw8WAh8ABRFVUkRVIChDT01QVUxTT1JZKWRkAgMPDxYCHwAFAjQ4ZGQCBQ8PFgIfAAUCMzRkZAIHDw8WAh8AZWRkAgkPDxYCHwAFAjgyZGQCCw8PFgIfAAUFNTUuMDNkZAINDw8WAh8ABQJEK2RkAg8PDxYCHwAFBFBhc3NkZAIDD2QWEAIBDw8WAh8ABRZJU0xBTUlZQVQgKENPTVBVTFNPUlkpZGQCAw8PFgIfAAUCMzJkZAIFDw8WAh8ABQIyN2RkAgcPDxYCHwBlZGQCCQ8PFgIfAAUCNTlkZAILDw8WAh8ABQU1OS4wMGRkAg0PDxYCHwAFAkQrZGQCDw8PFgIfAAUEUGFzc2RkAgQPZBYQAgEPDxYCHwAFHFBBS0lTVEFOIFNUVURJRVMoQ09NUFVMU09SWSlkZAIDDw8WAh8ABQIzMmRkAgUPDxYCHwAFAjE4ZGQCBw8PFgIfAGVkZAIJDw8WAh8ABQI1MGRkAgsPDxYCHwAFBTUwLjAwZGQCDQ8PFgIfAAUCRCtkZAIPDw8WAh8ABQRQYXNzZGQCBQ9kFhACAQ8PFgIfAAUYTUFUSEVNQVRJQ1MgKENPTVBVTFNPUlkpZGQCAw8PFgIfAAUCNDdkZAIFDw8WAh8ABQIzM2RkAgcPDxYCHwBlZGQCCQ8PFgIfAAUCODBkZAILDw8WAh8ABQU1My4zM2RkAg0PDxYCHwAFAkQrZGQCDw8PFgIfAAUEUGFzc2RkAgYPZBYQAgEPDxYCHwAFB1BIWVNJQ1NkZAIDDw8WAh8ABQI0NmRkAgUPDxYCHwAFAjM0ZGQCBw8PFgIfAAUCMjVkZAIJDw8WAh8ABQMxMDVkZAILDw8WAh8ABQU3MC4wMGRkAg0PDxYCHwAFAkMrZGQCDw8PFgIfAAUEUGFzc2RkAgcPZBYQAgEPDxYCHwAFCUNIRU1JU1RSWWRkAgMPDxYCHwAFAjM5ZGQCBQ8PFgIfAAUCMzBkZAIHDw8WAh8ABQIyMmRkAgkPDxYCHwAFAjkxZGQCCw8PFgIfAAUFNjAuNjdkZAINDw8WAh8ABQFDZGQCDw8PFgIfAAUEUGFzc2RkAggPZBYQAgEPDxYCHwAFEENPTVBVVEVSIFNDSUVOQ0VkZAIDDw8WAh8ABQIxN2RkAgUPDxYCHwAFAjI3ZGQCBw8PFgIfAAUCNDJkZAIJDw8WAh8ABQI4NmRkAgsPDxYCHwAFBTU3LjMzZGQCDQ8PFgIfAAUCRCtkZAIPDw8WAh8ABQRQYXNzZGRk3BxKbBtBf7aA2dD6YciLtWu+xXYugd9YcrfYpxg6gWo=">
 </div>
-<div class="watermark"><br><br><br></div>
+<img src="logo.jpeg" alt="Watermark Logo" class="image-watermark" />
 <div class="aspNetHidden">
-
-	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="6E5003F7">
+    <input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="6E5003F7">
 </div>
         <div align="center">
             <span id="lblMessage" style="color:#990000;"></span>
-            <table style="width: 800px; border:1px solid #ababab;">
+            <table style="width: 900px; height: 1000px; border:1px solid #ababab; position: relative;">
                 <tbody><tr>
                     <td class="td2">
                         <table style="width: 100%;" class="">
                             <tbody><tr style="text-align:center">
-                                <td>
+                                <td style="position: relative;">
+                                    <img src="logo.jpeg" alt="Logo" class="header-logo" />
                                     <h3>BOARD OF INTERMEDIATE AND SECONDARY EDUCATION RAWALPINDI</h3>
-									<h3>RESULT INTIMATION</h3>
-                                    <h3><u>
-                                        <span id="lbl_ExamName">HSSC Annual Examination 2023</span></u></h3>
+                                    <h3>RESULT INTIMATION</h3>
+                                    <h2><u><i>
+                                        <span id="lbl_ExamName">HSSC Annual Examination 2023</span></i></u></h2>
                                 </td>
                             </tr>
                             <tr>
-                                <td style="width: 70%">       
-                                    <table border="1" cellpadding="4" cellspacing="4" width="100%" style="background-color:#efefef; border:1px solid #ababab;">
+                                <td style="width: 70%">
+                                    <table border="1" cellpadding="4" cellspacing="4" width="100%" style="background-color:#eaf3eb; border:1px solid #ababab;">
                                         <tbody><tr>
                                             <td width="30%"><b>ROLL NO</b></td>
-											
-                                            <td><b><span id="lblRollNumber">762731</span>
-                                                </b>
-                                            </td>
+                                            <td><b><span id="lblRollNumber">762731</span></b></td>
                                         </tr>
                                         <tr>
                                             <td><b>STUDENT NAME</b></td>
-                                            <td> <b> <span id="lblName">HAZRAT ALI</span>
-                                                </b>
-                                            </td>
+                                            <td><b><span id="lblName">HAZRAT ALI</span></b></td>
                                         </tr>
                                         <tr>
                                             <td><b>STUDENT TYPE</b></td>
-                                            <td> <b> <span id="lblNameStudentType">REGULAR</span>
-                                                </b>
-                                            </td>
+                                            <td><b><span id="lblNameStudentType">REGULAR</span></b></td>
+                                        </tr>
+                                        <tr>
+                                            <td><b>GROUP</b></td>
+                                            <td><b><span id="lblGroup">Pre-Medical</span></b></td>
                                         </tr>
                                         <tr>
                                             <td><b>GRAND TOTAL</b></td>
-                                            <td> <b> <span id="lblTotal">853</span>
-                                                </b>
-                                            </td>
+                                            <td><b><span id="lblTotal">853</span></b></td>
                                         </tr>
                                         <tr>
                                             <td><b>STATUS</b></td>
-                                            <td> <b> <span id="lblStatus">PASS</span>
-
-                                                </b>
-
-                                            </td>
+                                            <td><b><span id="lblStatus">PASS</span></b></td>
                                         </tr>
                                         <tr>
                                             <td><b>FORM-ID (for office use only)</b></td>
-                                            <td> <b> <span id="lblFormID">2023 - 31</span>
-
-                                                </b>
-
-                                            </td>
+                                            <td><b><span id="lblFormID">2023 - 31</span></b></td>
                                         </tr>
                                     </tbody></table>
-
                                 </td>
                             </tr>
 
                             <tr>
                                 <td>
                                     <div id="Panel4">
-	
                                         <table cellspacing="0" border="1" cellpadding="0" style="width: 100%" class="Grid">
                                         <tbody><tr>
-                                            <th style="text-align: center; background-color: #005433; color: #FFFFFF; text-size: 450px"><b>Detail of Marks Obtained By Candidate</b></th>
+                                            <th style="text-align: center; background-color: #005433; color: #FFFFFF; font-size: 16px;"><b>Detail of Marks Obtained By Candidate</b></th>
                                         </tr>
                                         <tr>
-                                            <td style="text-align: center; background-color: lightgray">
-
-                                                
-                                                        <table style="width: 100%;">
+                                            <td style="text-align: center; background-color: #eaf3eb">
+                                                <table class="marks-table">
     <tbody>
         <tr>
-            <th align="left">SUBJECT</th>
-            <th style="text-align:center;">MAX</th>
-            <th style="text-align:center;">THEORY-I</th>
-            <th style="text-align:center;">THEORY-II</th>
-            <th style="text-align:center;">PRACTICAL</th>
-            <th style="text-align:center;">TOTAL</th>
-            <th style="text-align:center;">PERCENTILE MARKS</th>
-            <th style="text-align:center;">RELATIVE GRADE</th>
-            <th style="text-align:center;">P/F</th>
-            <th style="text-align:center;">REMARKS</th>
+            <th class="col-subject">SUBJECT</th>
+            <th class="col-equal">MAX</th>
+            <th class="col-equal">TH-I.</th>
+            <th class="col-equal">TH.-II</th>
+            <th class="col-equal">PR.</th>
+            <th class="col-equal">TOTAL</th>
+            <th class="col-equal">PERCENTILE</th>
+            <th class="col-equal">RELATIVE GRADE</th>
+            <th class="col-equal">P/F</th>
         </tr>
 
         <tr align="Center">
-            <td align="left" bgcolor="#FFFFFF">
+            <td class="col-subject" bgcolor="#FFFFFF">
                 <span id="Repeater_result4_Label1_0" style="font-weight:bold;">ENGLISH (COMPULSORY)</span>
             </td>
-            <td bgcolor="#FFFFFF"><span>200</span></td>
-            <td bgcolor="#FFFFFF"><span id="Repeater_result4_Label2_0">77</span></td>
-            <td bgcolor="#FFFFFF"><span id="Repeater_result4_Label3_0">79</span></td>
-            <td bgcolor="#FFFFFF"><span id="Repeater_result4_Label5_0">-</span></td>
-            <td bgcolor="#FFFFFF"><span id="Repeater_result4_Label6_0">156</span></td>
-            <td bgcolor="#FFFFFF"><span id="Repeater_result4_Label7_0">78.0%</span></td>
-            <td bgcolor="#FFFFFF"><span id="Repeater_result4_Label8_0">A</span></td>
-            <td bgcolor="#FFFFFF"><span>PASS</span></td>
-            <td bgcolor="#FFFFFF"><span id="Repeater_result4_Label4_0"></span></td>
+            <td class="col-equal" bgcolor="#FFFFFF"><span>200</span></td>
+            <td class="col-equal" bgcolor="#FFFFFF"><span id="Repeater_result4_Label2_0">77</span></td>
+            <td class="col-equal" bgcolor="#FFFFFF"><span id="Repeater_result4_Label3_0">79</span></td>
+            <td class="col-equal" bgcolor="#FFFFFF"><span id="Repeater_result4_Label5_0">-</span></td>
+            <td class="col-equal" bgcolor="#FFFFFF"><span id="Repeater_result4_Label6_0">156</span></td>
+            <td class="col-equal" bgcolor="#FFFFFF"><span id="Repeater_result4_Label7_0">78.0%</span></td>
+            <td class="col-equal" bgcolor="#FFFFFF"><span id="Repeater_result4_Label8_0">A</span></td>
+            <td class="col-equal" bgcolor="#FFFFFF"><span>PASS</span></td>
         </tr>
 
         <tr align="Center">
-            <td align="left" bgcolor="#FFFFFF">
+            <td class="col-subject" bgcolor="#FFFFFF">
                 <span id="Repeater_result4_Label1_1" style="font-weight:bold;">URDU (COMPULSORY)</span>
             </td>
-            <td bgcolor="#FFFFFF"><span>200</span></td>
-            <td bgcolor="#FFFFFF"><span id="Repeater_result4_Label2_1">81</span></td>
-            <td bgcolor="#FFFFFF"><span id="Repeater_result4_Label3_1">80</span></td>
-            <td bgcolor="#FFFFFF"><span id="Repeater_result4_Label5_1">-</span></td>
-            <td bgcolor="#FFFFFF"><span id="Repeater_result4_Label6_1">161</span></td>
-            <td bgcolor="#FFFFFF"><span id="Repeater_result4_Label7_1">80.5%</span></td>
-            <td bgcolor="#FFFFFF"><span id="Repeater_result4_Label8_1">A-1</span></td>
-            <td bgcolor="#FFFFFF"><span>PASS</span></td>
-            <td bgcolor="#FFFFFF"><span id="Repeater_result4_Label4_1"></span></td>
+            <td class="col-equal" bgcolor="#FFFFFF"><span>200</span></td>
+            <td class="col-equal" bgcolor="#FFFFFF"><span id="Repeater_result4_Label2_1">81</span></td>
+            <td class="col-equal" bgcolor="#FFFFFF"><span id="Repeater_result4_Label3_1">80</span></td>
+            <td class="col-equal" bgcolor="#FFFFFF"><span id="Repeater_result4_Label5_1">-</span></td>
+            <td class="col-equal" bgcolor="#FFFFFF"><span id="Repeater_result4_Label6_1">161</span></td>
+            <td class="col-equal" bgcolor="#FFFFFF"><span id="Repeater_result4_Label7_1">80.5%</span></td>
+            <td class="col-equal" bgcolor="#FFFFFF"><span id="Repeater_result4_Label8_1">A-1</span></td>
+            <td class="col-equal" bgcolor="#FFFFFF"><span>PASS</span></td>
         </tr>
 
         <tr align="Center">
-            <td align="left" bgcolor="#FFFFFF">
+            <td class="col-subject" bgcolor="#FFFFFF">
                 <span id="Repeater_result4_Label1_2" style="font-weight:bold;">ISLAMIC EDUCATION (COMPULSORY)</span>
             </td>
-            <td bgcolor="#FFFFFF"><span>050</span></td>
-            <td bgcolor="#FFFFFF"><span id="Repeater_result4_Label2_2">36</span></td>
-            <td bgcolor="#FFFFFF"><span id="Repeater_result4_Label3_2">-</span></td>
-            <td bgcolor="#FFFFFF"><span id="Repeater_result4_Label5_2">-</span></td>
-            <td bgcolor="#FFFFFF"><span id="Repeater_result4_Label6_2">036</span></td>
-            <td bgcolor="#FFFFFF"><span id="Repeater_result4_Label7_2">72.0%</span></td>
-            <td bgcolor="#FFFFFF"><span id="Repeater_result4_Label8_2">A</span></td>
-            <td bgcolor="#FFFFFF"><span>PASS</span></td>
-            <td bgcolor="#FFFFFF"><span id="Repeater_result4_Label4_2"></span></td>
+            <td class="col-equal" bgcolor="#FFFFFF"><span>050</span></td>
+            <td class="col-equal" bgcolor="#FFFFFF"><span id="Repeater_result4_Label2_2">36</span></td>
+            <td class="col-equal" bgcolor="#FFFFFF"><span id="Repeater_result4_Label3_2">-</span></td>
+            <td class="col-equal" bgcolor="#FFFFFF"><span id="Repeater_result4_Label5_2">-</span></td>
+            <td class="col-equal" bgcolor="#FFFFFF"><span id="Repeater_result4_Label6_2">036</span></td>
+            <td class="col-equal" bgcolor="#FFFFFF"><span id="Repeater_result4_Label7_2">72.0%</span></td>
+            <td class="col-equal" bgcolor="#FFFFFF"><span id="Repeater_result4_Label8_2">A</span></td>
+            <td class="col-equal" bgcolor="#FFFFFF"><span>PASS</span></td>
         </tr>
 
         <tr align="Center">
-            <td align="left" bgcolor="#FFFFFF">
+            <td class="col-subject" bgcolor="#FFFFFF">
                 <span id="Repeater_result4_Label1_3" style="font-weight:bold;">PAKISTAN STUDIES (COMPULSORY)</span>
             </td>
-            <td bgcolor="#FFFFFF"><span>050</span></td>
-            <td bgcolor="#FFFFFF"><span id="Repeater_result4_Label2_3">-</span></td>
-            <td bgcolor="#FFFFFF"><span id="Repeater_result4_Label3_3">39</span></td>
-            <td bgcolor="#FFFFFF"><span id="Repeater_result4_Label5_3">-</span></td>
-            <td bgcolor="#FFFFFF"><span id="Repeater_result4_Label6_3">039</span></td>
-            <td bgcolor="#FFFFFF"><span id="Repeater_result4_Label7_3">78.0%</span></td>
-            <td bgcolor="#FFFFFF"><span id="Repeater_result4_Label8_3">A</span></td>
-            <td bgcolor="#FFFFFF"><span>PASS</span></td>
-            <td bgcolor="#FFFFFF"><span id="Repeater_result4_Label4_3"></span></td>
+            <td class="col-equal" bgcolor="#FFFFFF"><span>050</span></td>
+            <td class="col-equal" bgcolor="#FFFFFF"><span id="Repeater_result4_Label2_3">-</span></td>
+            <td class="col-equal" bgcolor="#FFFFFF"><span id="Repeater_result4_Label3_3">39</span></td>
+            <td class="col-equal" bgcolor="#FFFFFF"><span id="Repeater_result4_Label5_3">-</span></td>
+            <td class="col-equal" bgcolor="#FFFFFF"><span id="Repeater_result4_Label6_3">039</span></td>
+            <td class="col-equal" bgcolor="#FFFFFF"><span id="Repeater_result4_Label7_3">78.0%</span></td>
+            <td class="col-equal" bgcolor="#FFFFFF"><span id="Repeater_result4_Label8_3">A</span></td>
+            <td class="col-equal" bgcolor="#FFFFFF"><span>PASS</span></td>
         </tr>
 
         <tr align="Center">
-            <td align="left" bgcolor="#FFFFFF">
+            <td class="col-subject" bgcolor="#FFFFFF">
                 <span id="Repeater_result4_Label1_4" style="font-weight:bold;">BIOLOGY</span>
             </td>
-            <td bgcolor="#FFFFFF"><span>200</span></td>
-            <td bgcolor="#FFFFFF"><span id="Repeater_result4_Label2_4">63</span></td>
-            <td bgcolor="#FFFFFF"><span id="Repeater_result4_Label3_4">64</span></td>
-            <td bgcolor="#FFFFFF"><span id="Repeater_result4_Label5_4">28</span></td>
-            <td bgcolor="#FFFFFF"><span id="Repeater_result4_Label6_4">155</span></td>
-            <td bgcolor="#FFFFFF"><span id="Repeater_result4_Label7_4">77.5%</span></td>
-            <td bgcolor="#FFFFFF"><span id="Repeater_result4_Label8_4">A</span></td>
-            <td bgcolor="#FFFFFF"><span>PASS</span></td>
-            <td bgcolor="#FFFFFF"><span id="Repeater_result4_Label4_4"></span></td>
+            <td class="col-equal" bgcolor="#FFFFFF"><span>200</span></td>
+            <td class="col-equal" bgcolor="#FFFFFF"><span id="Repeater_result4_Label2_4">63</span></td>
+            <td class="col-equal" bgcolor="#FFFFFF"><span id="Repeater_result4_Label3_4">64</span></td>
+            <td class="col-equal" bgcolor="#FFFFFF"><span id="Repeater_result4_Label5_4">28</span></td>
+            <td class="col-equal" bgcolor="#FFFFFF"><span id="Repeater_result4_Label6_4">155</span></td>
+            <td class="col-equal" bgcolor="#FFFFFF"><span id="Repeater_result4_Label7_4">77.5%</span></td>
+            <td class="col-equal" bgcolor="#FFFFFF"><span id="Repeater_result4_Label8_4">A</span></td>
+            <td class="col-equal" bgcolor="#FFFFFF"><span>PASS</span></td>
         </tr>
 
         <tr align="Center">
-            <td align="left" bgcolor="#FFFFFF">
+            <td class="col-subject" bgcolor="#FFFFFF">
                 <span id="Repeater_result4_Label1_5" style="font-weight:bold;">PHYSICS</span>
             </td>
-            <td bgcolor="#FFFFFF"><span>200</span></td>
-            <td bgcolor="#FFFFFF"><span id="Repeater_result4_Label2_5">59</span></td>
-            <td bgcolor="#FFFFFF"><span id="Repeater_result4_Label3_5">61</span></td>
-            <td bgcolor="#FFFFFF"><span id="Repeater_result4_Label5_5">27</span></td>
-            <td bgcolor="#FFFFFF"><span id="Repeater_result4_Label6_5">147</span></td>
-            <td bgcolor="#FFFFFF"><span id="Repeater_result4_Label7_5">73.5%</span></td>
-            <td bgcolor="#FFFFFF"><span id="Repeater_result4_Label8_5">A</span></td>
-            <td bgcolor="#FFFFFF"><span>PASS</span></td>
-            <td bgcolor="#FFFFFF"><span id="Repeater_result4_Label4_5"></span></td>
+            <td class="col-equal" bgcolor="#FFFFFF"><span>200</span></td>
+            <td class="col-equal" bgcolor="#FFFFFF"><span id="Repeater_result4_Label2_5">59</span></td>
+            <td class="col-equal" bgcolor="#FFFFFF"><span id="Repeater_result4_Label3_5">61</span></td>
+            <td class="col-equal" bgcolor="#FFFFFF"><span id="Repeater_result4_Label5_5">27</span></td>
+            <td class="col-equal" bgcolor="#FFFFFF"><span id="Repeater_result4_Label6_5">147</span></td>
+            <td class="col-equal" bgcolor="#FFFFFF"><span id="Repeater_result4_Label7_5">73.5%</span></td>
+            <td class="col-equal" bgcolor="#FFFFFF"><span id="Repeater_result4_Label8_5">A</span></td>
+            <td class="col-equal" bgcolor="#FFFFFF"><span>PASS</span></td>
         </tr>
 
         <tr align="Center">
-            <td align="left" bgcolor="#FFFFFF">
+            <td class="col-subject" bgcolor="#FFFFFF">
                 <span id="Repeater_result4_Label1_6" style="font-weight:bold;">CHEMISTRY</span>
             </td>
-            <td bgcolor="#FFFFFF"><span>200</span></td>
-            <td bgcolor="#FFFFFF"><span id="Repeater_result4_Label2_6">67</span></td>
-            <td bgcolor="#FFFFFF"><span id="Repeater_result4_Label3_6">64</span></td>
-            <td bgcolor="#FFFFFF"><span id="Repeater_result4_Label5_6">28</span></td>
-            <td bgcolor="#FFFFFF"><span id="Repeater_result4_Label6_6">159</span></td>
-            <td bgcolor="#FFFFFF"><span id="Repeater_result4_Label7_6">79.5%</span></td>
-            <td bgcolor="#FFFFFF"><span id="Repeater_result4_Label8_6">A</span></td>
-            <td bgcolor="#FFFFFF"><span>PASS</span></td>
-            <td bgcolor="#FFFFFF"><span id="Repeater_result4_Label4_6"></span></td>
+            <td class="col-equal" bgcolor="#FFFFFF"><span>200</span></td>
+            <td class="col-equal" bgcolor="#FFFFFF"><span id="Repeater_result4_Label2_6">67</span></td>
+            <td class="col-equal" bgcolor="#FFFFFF"><span id="Repeater_result4_Label3_6">64</span></td>
+            <td class="col-equal" bgcolor="#FFFFFF"><span id="Repeater_result4_Label5_6">28</span></td>
+            <td class="col-equal" bgcolor="#FFFFFF"><span id="Repeater_result4_Label6_6">159</span></td>
+            <td class="col-equal" bgcolor="#FFFFFF"><span id="Repeater_result4_Label7_6">79.5%</span></td>
+            <td class="col-equal" bgcolor="#FFFFFF"><span id="Repeater_result4_Label8_6">A</span></td>
+            <td class="col-equal" bgcolor="#FFFFFF"><span>PASS</span></td>
         </tr>
 
         <tr>
-            <th align="Center">TOTAL</th>
-            <th style="text-align:center;">1100</th>
-            <th style="text-align:center;">383</th>
-            <th style="text-align:center;">387</th>
-            <th style="text-align:center;">83</th>
-            <th style="text-align:center;">853</th>
-            <th style="text-align:center;">77.5%</th>
-            <th style="text-align:center;">A</th>
-            <th style="text-align:center;">PASS</th>
-            <th style="text-align:center;"></th>
+            <th class="col-subject" style="text-align:center;">TOTAL</th>
+            <th class="col-equal">1100</th>
+            <th class="col-equal">383</th>
+            <th class="col-equal">387</th>
+            <th class="col-equal">83</th>
+            <th class="col-equal">853</th>
+            <th class="col-equal">77.5%</th>
+            <th class="col-equal">A</th>
+            <th class="col-equal">PASS</th>
         </tr>
     </tbody>
 </table>
-                                                        <h3><!--Note: This certificate is issued without alteration and erasure.--></h3>
-                                                    
-                                                
-
-
+                                                <h3>Note: This certificate is issued without alteration and erasure.</h3>
                                             </td>
                                         </tr>
                                     </tbody></table>
-
-
-                                    
-</div>
                                 </td>
                             </tr>
                             <tr>
                                 <td style="text-align: Center; padding: 11px; font-size:11px;" class="auto-style4">© www.biserawalpindi.edu.pk | Developed by Computer Cell BISE RWP</td>
                             </tr>
-
                         </tbody></table>
-        
-    
+                    </td>
+                </tr>
+            </tbody></table>
+        </div>
 <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/v31edd6df95cf4e85bb4c19e7a9bdbcba1788362987495" integrity="sha512-iIg7k2xntmwu6/uSb5tpc/hySgZc4eoL31yB29W6tJFo2akwjPWcEqnCEdJvGexCL0KEQwVYv5BlowfhVz26hg==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;aeb157e7ad654df49b2c0c774ee86ce3&quot;,&quot;r&quot;:1,&quot;spa&quot;:2}" crossorigin="anonymous"></script>
-
-
-</td></tr></tbody></table></div></form></body></html>
+</form></body></html>
